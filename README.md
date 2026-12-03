@@ -2,4 +2,4 @@
 
 Site pessoal publicado com GitHub Pages em https://isacghilardi.github.io
 
-Página única em HTML, CSS e JavaScript puros, sem build. Para editar, altere `index.html` e faça push na branch `main`.
+Estes arquivos são a versão compilada do portfólio (React + Vite, no estilo do Astro Association Template, MIT). O código-fonte fica na pasta `Portfolio` do projeto. Para publicar uma nova versão, rode `npm run build` lá e copie o conteúdo de `dist/` para a raiz deste repositório.
